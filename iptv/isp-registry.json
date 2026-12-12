@@ -1,0 +1,1305 @@
+{
+  "schemaVersion": 1,
+  "repo": "jioycc-ctrl/iptv",
+  "branch": "main",
+  "updatedAt": "2026-12-12T13:58:02.936Z",
+  "stats": {
+    "provinceCount": 32,
+    "playlistCount": 58,
+    "totalStreams": 16824,
+    "ipv4Streams": 15134,
+    "ipv6Streams": 1690
+  },
+  "provinces": [
+    {
+      "code": "th",
+      "name": "泰国",
+      "aliases": [
+        "thailand",
+        "th"
+      ],
+      "isps": {
+        "broadcast": [
+          {
+            "name": "泰国广电单播",
+            "file": "iptv/isp/th-broadcast.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/th-broadcast.m3u",
+            "channelCount": 83,
+            "streamCount": 86,
+            "ipv4Count": 86,
+            "ipv6Count": 0,
+            "sha256": "531f2224910d8ed89a7d3d102974f1d8dab08ecf8bba464e4b9a5f5726f35a29",
+            "updatedAt": "2026-12-09T21:29:59.034Z",
+            "upstreams": [
+              "iptv-org"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "vn",
+      "name": "越南",
+      "aliases": [
+        "vietnam",
+        "vn"
+      ],
+      "isps": {
+        "broadcast": [
+          {
+            "name": "越南广电单播",
+            "file": "iptv/isp/vn-broadcast.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/vn-broadcast.m3u",
+            "channelCount": 121,
+            "streamCount": 131,
+            "ipv4Count": 131,
+            "ipv6Count": 0,
+            "sha256": "7cdcd8f2f0616a34a96b6ad3a4d0b7e0cde8a320aaff9ef2307346c5a48fa209",
+            "updatedAt": "2026-12-09T21:29:59.034Z",
+            "upstreams": [
+              "iptv-org"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "la",
+      "name": "老挝",
+      "aliases": [
+        "laos",
+        "la"
+      ],
+      "isps": {
+        "broadcast": [
+          {
+            "name": "老挝广电单播",
+            "file": "iptv/isp/la-broadcast.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/la-broadcast.m3u",
+            "channelCount": 9,
+            "streamCount": 9,
+            "ipv4Count": 9,
+            "ipv6Count": 0,
+            "sha256": "415eee3fd293f3c1be2ecf86bcb218a20d670f70b4a6a07fa74e28cf020f458a",
+            "updatedAt": "2026-12-09T21:29:59.034Z",
+            "upstreams": [
+              "iptv-org"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "beijing",
+      "name": "北京",
+      "aliases": [
+        "beijing",
+        "bj"
+      ],
+      "isps": {
+        "telecom": [
+          {
+            "name": "北京电信单播",
+            "file": "iptv/isp/beijing-telecom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/beijing-telecom.m3u",
+            "channelCount": 30,
+            "streamCount": 30,
+            "ipv4Count": 30,
+            "ipv6Count": 0,
+            "sha256": "7f1a7c74596184e38ecee9362ebf4baa995919acd54a8ba5e170d610d8423248",
+            "updatedAt": "2026-12-01T12:21:56.960Z",
+            "upstreams": [
+              "laobaitv"
+            ]
+          }
+        ],
+        "unicom": [
+          {
+            "name": "北京联通单播",
+            "file": "iptv/isp/beijing-unicom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/beijing-unicom.m3u",
+            "channelCount": 55,
+            "streamCount": 55,
+            "ipv4Count": 53,
+            "ipv6Count": 2,
+            "sha256": "eedd3048510fd94a29e281f2f5fd4cb6ecd52cfbea6ccfb02527ed8b9f406986",
+            "updatedAt": "2026-12-01T12:21:56.960Z",
+            "upstreams": [
+              "laobaitv",
+              "laobaitv-bak"
+            ]
+          }
+        ],
+        "mobile": [
+          {
+            "name": "北京移动单播",
+            "file": "iptv/isp/beijing-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/beijing-mobile.m3u",
+            "channelCount": 239,
+            "streamCount": 401,
+            "ipv4Count": 401,
+            "ipv6Count": 0,
+            "sha256": "c711d784c57f17c9b9ec5488a86325d04b5f0b97534bcb33e1413b73d1d46925",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "laobaitv-ott",
+              "myiptv-cdn"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "shanghai",
+      "name": "上海",
+      "aliases": [
+        "shanghai",
+        "sh"
+      ],
+      "isps": {
+        "unicom": [
+          {
+            "name": "上海联通单播",
+            "file": "iptv/isp/shanghai-unicom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/shanghai-unicom.m3u",
+            "channelCount": 75,
+            "streamCount": 81,
+            "ipv4Count": 81,
+            "ipv6Count": 0,
+            "sha256": "73f94d38efb6891bfb0ac4cd88402b6e27698d89731061cc226a723e719b027e",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-bestv"
+            ]
+          }
+        ],
+        "mobile": [
+          {
+            "name": "上海移动单播",
+            "file": "iptv/isp/shanghai-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/shanghai-mobile.m3u",
+            "channelCount": 239,
+            "streamCount": 314,
+            "ipv4Count": 314,
+            "ipv6Count": 0,
+            "sha256": "ca73ad6a3ccdc9dfb36ee6ec3dbc862e501e699ed77bc462dd6ff2121386a979",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "fanjunjia",
+              "sumingyd"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "chongqing",
+      "name": "重庆",
+      "aliases": [
+        "chongqing",
+        "cq"
+      ],
+      "isps": {
+        "telecom": [
+          {
+            "name": "重庆电信单播",
+            "file": "iptv/isp/chongqing-telecom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/chongqing-telecom.m3u",
+            "channelCount": 31,
+            "streamCount": 55,
+            "ipv4Count": 55,
+            "ipv6Count": 0,
+            "sha256": "b2d0dc56e729f12750d9c5de5f85c573fba0f7a200ed4aa4d3d9b184eb67c268",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-pltv"
+            ]
+          }
+        ],
+        "broadcast": [
+          {
+            "name": "重庆广电单播",
+            "file": "iptv/isp/chongqing-broadcast.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/chongqing-broadcast.m3u",
+            "channelCount": 168,
+            "streamCount": 178,
+            "ipv4Count": 178,
+            "ipv6Count": 0,
+            "sha256": "2a611203791728bedd13e99ef9c75e7d132ccf8b902570154f2de18a4e1fe0b0",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-cable"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "hebei",
+      "name": "河北",
+      "aliases": [
+        "hebei",
+        "he"
+      ],
+      "isps": {
+        "mobile": [
+          {
+            "name": "河北移动单播",
+            "file": "iptv/isp/hebei-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/hebei-mobile.m3u",
+            "channelCount": 86,
+            "streamCount": 86,
+            "ipv4Count": 86,
+            "ipv6Count": 0,
+            "sha256": "4c0e51e4ed697ff01be745b81f7bea9c76cd1c8d5e6a662a101a7c1c638aef92",
+            "updatedAt": "2026-12-08T06:39:52.964Z",
+            "upstreams": [
+              "sumingyd"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "shanxi",
+      "name": "山西",
+      "aliases": [
+        "shanxi",
+        "sx"
+      ],
+      "isps": {
+        "mobile": [
+          {
+            "name": "山西移动单播",
+            "file": "iptv/isp/shanxi-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/shanxi-mobile.m3u",
+            "channelCount": 250,
+            "streamCount": 487,
+            "ipv4Count": 487,
+            "ipv6Count": 0,
+            "sha256": "7b30f26853aa77fa891dcf78f8246c1f25b38ff4dc9a6d4d8e4f474e732e807f",
+            "updatedAt": "2026-12-01T12:21:56.960Z",
+            "upstreams": [
+              "web1n",
+              "sumingyd"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "neimenggu",
+      "name": "内蒙古",
+      "aliases": [
+        "neimenggu",
+        "inner mongolia",
+        "nmg"
+      ],
+      "isps": {
+        "mobile": [
+          {
+            "name": "内蒙古移动单播",
+            "file": "iptv/isp/neimenggu-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/neimenggu-mobile.m3u",
+            "channelCount": 412,
+            "streamCount": 534,
+            "ipv4Count": 255,
+            "ipv6Count": 279,
+            "sha256": "c2eaef5ef37f80fe4048eed29a7c13eed5919a364d2219f98427161cfa857647",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "sumingyd",
+              "myiptv-hhht",
+              "myiptv-v6"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "liaoning",
+      "name": "辽宁",
+      "aliases": [
+        "liaoning",
+        "ln"
+      ],
+      "isps": {
+        "mobile": [
+          {
+            "name": "辽宁移动单播",
+            "file": "iptv/isp/liaoning-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/liaoning-mobile.m3u",
+            "channelCount": 117,
+            "streamCount": 168,
+            "ipv4Count": 168,
+            "ipv6Count": 0,
+            "sha256": "c7d482763b73e8fe7730f3f991737a59671d148dffb76dc365525d8a6519dabf",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-cdn"
+            ]
+          }
+        ],
+        "broadcast": [
+          {
+            "name": "辽宁广电单播",
+            "file": "iptv/isp/liaoning-broadcast.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/liaoning-broadcast.m3u",
+            "channelCount": 193,
+            "streamCount": 263,
+            "ipv4Count": 263,
+            "ipv6Count": 0,
+            "sha256": "af64ec56fdbbf0530ecb4f3e56f6de239c1edce6851596258f01ebc1841bd48c",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-ln",
+              "myiptv-dl"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "jilin",
+      "name": "吉林",
+      "aliases": [
+        "jilin",
+        "jl"
+      ],
+      "isps": {
+        "mobile": [
+          {
+            "name": "吉林移动单播",
+            "file": "iptv/isp/jilin-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/jilin-mobile.m3u",
+            "channelCount": 115,
+            "streamCount": 204,
+            "ipv4Count": 204,
+            "ipv6Count": 0,
+            "sha256": "34d0adc6c92ef4da9c5323f214403dc11a2728ce268776080bb831b38829e7a0",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-cc"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "heilongjiang",
+      "name": "黑龙江",
+      "aliases": [
+        "heilongjiang",
+        "hlj"
+      ],
+      "isps": {
+        "mobile": [
+          {
+            "name": "黑龙江移动单播",
+            "file": "iptv/isp/heilongjiang-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/heilongjiang-mobile.m3u",
+            "channelCount": 243,
+            "streamCount": 395,
+            "ipv4Count": 395,
+            "ipv6Count": 0,
+            "sha256": "4dcf7c5dfe4503c813e0284e925d8947d737297d1390b0b9953ed8aadf29d31a",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "sumingyd",
+              "myiptv-cdn"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "jiangsu",
+      "name": "江苏",
+      "aliases": [
+        "jiangsu",
+        "js"
+      ],
+      "isps": {
+        "telecom": [
+          {
+            "name": "江苏电信单播",
+            "file": "iptv/isp/jiangsu-telecom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/jiangsu-telecom.m3u",
+            "channelCount": 681,
+            "streamCount": 937,
+            "ipv4Count": 937,
+            "ipv6Count": 0,
+            "sha256": "93a76d114e075de2d2f89a39c24eb8c165abf3b60d3ec374f6d4fc6365cce7f9",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "jsiptv",
+              "myiptv-nj"
+            ]
+          }
+        ],
+        "unicom": [
+          {
+            "name": "江苏联通单播",
+            "file": "iptv/isp/jiangsu-unicom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/jiangsu-unicom.m3u",
+            "channelCount": 182,
+            "streamCount": 225,
+            "ipv4Count": 225,
+            "ipv6Count": 0,
+            "sha256": "2d21edd321a41ae8fd3ed5e52a2c61e5151e30280048edc58344d1f3172cc04b",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "JSLT",
+              "lesca",
+              "sumingyd"
+            ]
+          }
+        ],
+        "mobile": [
+          {
+            "name": "江苏移动单播",
+            "file": "iptv/isp/jiangsu-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/jiangsu-mobile.m3u",
+            "channelCount": 757,
+            "streamCount": 1500,
+            "ipv4Count": 933,
+            "ipv6Count": 567,
+            "sha256": "a22735cb3ab2c619cb40d8cb0c79d32ee0ec659ff5726dabcf66e893545e4e38",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "cicivi",
+              "0x1301FDF",
+              "0x1301FDF-v6",
+              "molu",
+              "sumingyd",
+              "myiptv-cdn"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "zhejiang",
+      "name": "浙江",
+      "aliases": [
+        "zhejiang",
+        "zj"
+      ],
+      "isps": {
+        "unicom": [
+          {
+            "name": "浙江联通单播",
+            "file": "iptv/isp/zhejiang-unicom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/zhejiang-unicom.m3u",
+            "channelCount": 198,
+            "streamCount": 217,
+            "ipv4Count": 217,
+            "ipv6Count": 0,
+            "sha256": "4c426a6249a084534ed0d7bf16a1eb958ebb8e37f9ec7049557d567b1faec50b",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "sumingyd",
+              "myiptv-hz"
+            ]
+          }
+        ],
+        "mobile": [
+          {
+            "name": "浙江移动单播",
+            "file": "iptv/isp/zhejiang-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/zhejiang-mobile.m3u",
+            "channelCount": 313,
+            "streamCount": 501,
+            "ipv4Count": 501,
+            "ipv6Count": 0,
+            "sha256": "c6bf2844309b9556cf8a99369740545801b33897c5ca536708186ecea9b750dd",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "sumingyd",
+              "myiptv-cdn"
+            ]
+          }
+        ],
+        "broadcast": [
+          {
+            "name": "浙江广电单播",
+            "file": "iptv/isp/zhejiang-broadcast.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/zhejiang-broadcast.m3u",
+            "channelCount": 12,
+            "streamCount": 48,
+            "ipv4Count": 48,
+            "ipv6Count": 0,
+            "sha256": "f6644f96ff84bbaeba6b0d48ce5bf9228cdbba91f77d682797574159ab9ab509",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-cztv"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "anhui",
+      "name": "安徽",
+      "aliases": [
+        "anhui",
+        "ah"
+      ],
+      "isps": {
+        "telecom": [
+          {
+            "name": "安徽电信单播",
+            "file": "iptv/isp/anhui-telecom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/anhui-telecom.m3u",
+            "channelCount": 132,
+            "streamCount": 133,
+            "ipv4Count": 133,
+            "ipv6Count": 0,
+            "sha256": "7adf41f10785cc1374ed45a382116a47220c302b176d96b184c798f77ba6fa1a",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-hf"
+            ]
+          }
+        ],
+        "mobile": [
+          {
+            "name": "安徽移动单播",
+            "file": "iptv/isp/anhui-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/anhui-mobile.m3u",
+            "channelCount": 219,
+            "streamCount": 220,
+            "ipv4Count": 220,
+            "ipv6Count": 0,
+            "sha256": "83abc9cc200aa0aeb349c2eb0d911052090c868a9f004970d776f02f17aff398",
+            "updatedAt": "2026-12-08T06:39:52.964Z",
+            "upstreams": [
+              "sumingyd"
+            ]
+          }
+        ],
+        "broadcast": [
+          {
+            "name": "安徽广电单播",
+            "file": "iptv/isp/anhui-broadcast.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/anhui-broadcast.m3u",
+            "channelCount": 144,
+            "streamCount": 149,
+            "ipv4Count": 149,
+            "ipv6Count": 0,
+            "sha256": "25614c3105f0383b3aee9d44472e925a4f1ee11db9d32be24c228bab7c437adf",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-gd"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "fujian",
+      "name": "福建",
+      "aliases": [
+        "fujian",
+        "fj"
+      ],
+      "isps": {
+        "telecom": [
+          {
+            "name": "福建电信单播",
+            "file": "iptv/isp/fujian-telecom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/fujian-telecom.m3u",
+            "channelCount": 89,
+            "streamCount": 113,
+            "ipv4Count": 113,
+            "ipv6Count": 0,
+            "sha256": "a1820424bf474d56832312502786af8ffbd23efcbfddd05362f4cbf3874212c4",
+            "updatedAt": "2026-12-08T06:39:52.964Z",
+            "upstreams": [
+              "sumingyd",
+              "zengzw81"
+            ]
+          }
+        ],
+        "mobile": [
+          {
+            "name": "福建移动单播",
+            "file": "iptv/isp/fujian-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/fujian-mobile.m3u",
+            "channelCount": 206,
+            "streamCount": 394,
+            "ipv4Count": 394,
+            "ipv6Count": 0,
+            "sha256": "359c060efd863ccf2b2f4251570f00fc649d160b8d9180f454fb347426642a5a",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "sumingyd",
+              "myiptv-cdn"
+            ]
+          }
+        ],
+        "broadcast": [
+          {
+            "name": "福建广电单播",
+            "file": "iptv/isp/fujian-broadcast.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/fujian-broadcast.m3u",
+            "channelCount": 9,
+            "streamCount": 16,
+            "ipv4Count": 16,
+            "ipv6Count": 0,
+            "sha256": "490f6aa7999945a180af4ac352a4cb94405c015777c447bc8525891d02f6532e",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-xm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "jiangxi",
+      "name": "江西",
+      "aliases": [
+        "jiangxi",
+        "jx"
+      ],
+      "isps": {
+        "telecom": [
+          {
+            "name": "江西电信单播",
+            "file": "iptv/isp/jiangxi-telecom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/jiangxi-telecom.m3u",
+            "channelCount": 3,
+            "streamCount": 5,
+            "ipv4Count": 5,
+            "ipv6Count": 0,
+            "sha256": "6b982b16fed8ab2f66b4ee1a08e156be172ca4ed009127c53ce63a4f7109174d",
+            "updatedAt": "2026-12-08T06:39:52.964Z",
+            "upstreams": [
+              "sumingyd"
+            ]
+          }
+        ],
+        "mobile": [
+          {
+            "name": "江西移动单播",
+            "file": "iptv/isp/jiangxi-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/jiangxi-mobile.m3u",
+            "channelCount": 198,
+            "streamCount": 294,
+            "ipv4Count": 294,
+            "ipv6Count": 0,
+            "sha256": "1cce1a9cdb9fb88ca9b75be5707eb7715316cf99f25b6855c4fb38ba558b587b",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "sumingyd",
+              "myiptv-cdn"
+            ]
+          }
+        ],
+        "broadcast": [
+          {
+            "name": "江西广电单播",
+            "file": "iptv/isp/jiangxi-broadcast.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/jiangxi-broadcast.m3u",
+            "channelCount": 99,
+            "streamCount": 100,
+            "ipv4Count": 100,
+            "ipv6Count": 0,
+            "sha256": "5e898466978713a673a3639f4b03fe05799aacf6eddb0786c28dd1d3cca0ec73",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-gd"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "shandong",
+      "name": "山东",
+      "aliases": [
+        "shandong",
+        "sd"
+      ],
+      "isps": {
+        "telecom": [
+          {
+            "name": "山东电信单播",
+            "file": "iptv/isp/shandong-telecom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/shandong-telecom.m3u",
+            "channelCount": 256,
+            "streamCount": 271,
+            "ipv4Count": 271,
+            "ipv6Count": 0,
+            "sha256": "227dc4b14cf3418bf07a7e03b763b0ba6cda6c085aa603310e68d4f9f8fdab42",
+            "updatedAt": "2026-12-08T06:39:52.964Z",
+            "upstreams": [
+              "sumingyd"
+            ]
+          }
+        ],
+        "unicom": [
+          {
+            "name": "山东联通单播",
+            "file": "iptv/isp/shandong-unicom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/shandong-unicom.m3u",
+            "channelCount": 33,
+            "streamCount": 33,
+            "ipv4Count": 33,
+            "ipv6Count": 0,
+            "sha256": "e22f4fa8fcb5dc1a7c43be1a9b97169dfe9b365d1de0a8cd93039057bbd0d527",
+            "updatedAt": "2026-12-01T12:21:56.960Z",
+            "upstreams": [
+              "laobaitv-jn",
+              "laobaitv-zb"
+            ]
+          }
+        ],
+        "mobile": [
+          {
+            "name": "山东移动单播",
+            "file": "iptv/isp/shandong-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/shandong-mobile.m3u",
+            "channelCount": 416,
+            "streamCount": 435,
+            "ipv4Count": 435,
+            "ipv6Count": 0,
+            "sha256": "dd17ffa24cc2590ef6e23f73076322b60efa7cb3bf939e99ccdc223010dfe7fc",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "sumingyd",
+              "sumingyd-taian",
+              "laobaitv",
+              "myiptv-snm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "henan",
+      "name": "河南",
+      "aliases": [
+        "henan",
+        "ha"
+      ],
+      "isps": {
+        "telecom": [
+          {
+            "name": "河南电信单播",
+            "file": "iptv/isp/henan-telecom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/henan-telecom.m3u",
+            "channelCount": 154,
+            "streamCount": 156,
+            "ipv4Count": 156,
+            "ipv6Count": 0,
+            "sha256": "fbe09b85628875d60ff953bd6c3e0977e938cdc99d5899c93437f049092a64c5",
+            "updatedAt": "2026-12-08T06:39:52.964Z",
+            "upstreams": [
+              "sumingyd"
+            ]
+          }
+        ],
+        "mobile": [
+          {
+            "name": "河南移动单播",
+            "file": "iptv/isp/henan-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/henan-mobile.m3u",
+            "channelCount": 456,
+            "streamCount": 1118,
+            "ipv4Count": 663,
+            "ipv6Count": 455,
+            "sha256": "97f7009cbc65e08592259be17948d78edae32b5ce13b5ff290cc13019753baf6",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "vnsu",
+              "elykia",
+              "sumingyd",
+              "myiptv-v6"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "hubei",
+      "name": "湖北",
+      "aliases": [
+        "hubei",
+        "hb"
+      ],
+      "isps": {
+        "mobile": [
+          {
+            "name": "湖北移动单播",
+            "file": "iptv/isp/hubei-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/hubei-mobile.m3u",
+            "channelCount": 253,
+            "streamCount": 1500,
+            "ipv4Count": 1500,
+            "ipv6Count": 0,
+            "sha256": "7ded78616248b141fcdef643c67961dc59a450deaf0ec04356db4424cae82424",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "sumingyd",
+              "myiptv-cdn2",
+              "myiptv-wh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "hunan",
+      "name": "湖南",
+      "aliases": [
+        "hunan",
+        "hn"
+      ],
+      "isps": {
+        "mobile": [
+          {
+            "name": "湖南移动单播",
+            "file": "iptv/isp/hunan-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/hunan-mobile.m3u",
+            "channelCount": 334,
+            "streamCount": 1016,
+            "ipv4Count": 861,
+            "ipv6Count": 155,
+            "sha256": "db7bc86f1e8588354321f6d62fca70fafe1b95abe950d80b7c5990cccc39c71b",
+            "updatedAt": "2026-12-08T06:39:52.964Z",
+            "upstreams": [
+              "sumingyd",
+              "tianunusual-v6"
+            ]
+          }
+        ],
+        "broadcast": [
+          {
+            "name": "湖南广电单播",
+            "file": "iptv/isp/hunan-broadcast.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/hunan-broadcast.m3u",
+            "channelCount": 85,
+            "streamCount": 85,
+            "ipv4Count": 85,
+            "ipv6Count": 0,
+            "sha256": "82c36d4bcda2a48bff3780cf4380bc54c3b4cc4d88481e4993d43dd775f88b8e",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-cable"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "guangdong",
+      "name": "广东",
+      "aliases": [
+        "guangdong",
+        "gd"
+      ],
+      "isps": {
+        "unicom": [
+          {
+            "name": "广东联通单播",
+            "file": "iptv/isp/guangdong-unicom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/guangdong-unicom.m3u",
+            "channelCount": 232,
+            "streamCount": 271,
+            "ipv4Count": 271,
+            "ipv6Count": 0,
+            "sha256": "ad67d690c2b87d744ffcc26eb379051e29b4d8a8ffbe029d9e55e151c0e0617c",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "sumingyd",
+              "myiptv-gz"
+            ]
+          }
+        ],
+        "mobile": [
+          {
+            "name": "广东移动单播",
+            "file": "iptv/isp/guangdong-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/guangdong-mobile.m3u",
+            "channelCount": 105,
+            "streamCount": 128,
+            "ipv4Count": 128,
+            "ipv6Count": 0,
+            "sha256": "2fb66b6e3fa039410eb0c15a6ab916ea46afe6869524814290d5f6a5896654ad",
+            "updatedAt": "2026-12-08T06:39:52.964Z",
+            "upstreams": [
+              "sumingyd"
+            ]
+          }
+        ],
+        "broadcast": [
+          {
+            "name": "广东广电单播",
+            "file": "iptv/isp/guangdong-broadcast.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/guangdong-broadcast.m3u",
+            "channelCount": 209,
+            "streamCount": 209,
+            "ipv4Count": 209,
+            "ipv6Count": 0,
+            "sha256": "7efed31f2109b1f6e12219ebe4592c05f288e39ca1945fafbabdec57e3b7ff77",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-gd"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "guangxi",
+      "name": "广西",
+      "aliases": [
+        "guangxi",
+        "gx"
+      ],
+      "isps": {
+        "mobile": [
+          {
+            "name": "广西移动单播",
+            "file": "iptv/isp/guangxi-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/guangxi-mobile.m3u",
+            "channelCount": 123,
+            "streamCount": 450,
+            "ipv4Count": 227,
+            "ipv6Count": 223,
+            "sha256": "21bb091adbdb9e5ddc8bb7b1a3378baefe851ce85f35320e2d1236db13dc2404",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-cdn",
+              "myiptv-gl"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "sichuan",
+      "name": "四川",
+      "aliases": [
+        "sichuan",
+        "sc"
+      ],
+      "isps": {
+        "telecom": [
+          {
+            "name": "四川电信单播",
+            "file": "iptv/isp/sichuan-telecom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/sichuan-telecom.m3u",
+            "channelCount": 327,
+            "streamCount": 330,
+            "ipv4Count": 330,
+            "ipv6Count": 0,
+            "sha256": "41b70a60e3e421df61205e2e1daa39940dc7cf5cdccb24e8e9dd21b3eac5f7f2",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "sumingyd",
+              "laobaitv-cd",
+              "myiptv-cd"
+            ]
+          }
+        ],
+        "unicom": [
+          {
+            "name": "四川联通单播",
+            "file": "iptv/isp/sichuan-unicom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/sichuan-unicom.m3u",
+            "channelCount": 134,
+            "streamCount": 139,
+            "ipv4Count": 139,
+            "ipv6Count": 0,
+            "sha256": "4d1011e05274b835ab07661a519cf193baf141f0868fb2b32701ad8f55beb732",
+            "updatedAt": "2026-12-08T06:39:52.964Z",
+            "upstreams": [
+              "sumingyd"
+            ]
+          }
+        ],
+        "mobile": [
+          {
+            "name": "四川移动单播",
+            "file": "iptv/isp/sichuan-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/sichuan-mobile.m3u",
+            "channelCount": 138,
+            "streamCount": 138,
+            "ipv4Count": 138,
+            "ipv6Count": 0,
+            "sha256": "33715d8dc72e0d6e79b47c61138197676f7d860e642b1c1c4f74c3742f28f15a",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "laobaitv",
+              "myiptv-cd"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "guizhou",
+      "name": "贵州",
+      "aliases": [
+        "guizhou",
+        "gz"
+      ],
+      "isps": {
+        "telecom": [
+          {
+            "name": "贵州电信单播",
+            "file": "iptv/isp/guizhou-telecom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/guizhou-telecom.m3u",
+            "channelCount": 43,
+            "streamCount": 43,
+            "ipv4Count": 43,
+            "ipv6Count": 0,
+            "sha256": "0a3009ae4bd97d0f91b8cd644be1ee121b8562c85bf0d53d6bcf2f133b743fce",
+            "updatedAt": "2026-12-01T12:21:56.960Z",
+            "upstreams": [
+              "laobaitv",
+              "laobaitv-bak"
+            ]
+          }
+        ],
+        "mobile": [
+          {
+            "name": "贵州移动单播",
+            "file": "iptv/isp/guizhou-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/guizhou-mobile.m3u",
+            "channelCount": 222,
+            "streamCount": 336,
+            "ipv4Count": 336,
+            "ipv6Count": 0,
+            "sha256": "c9da9cf1d97373ed2945f6c3a974670e2301d52c9f79a3538996b9a6e3dae937",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "sumingyd",
+              "myiptv-cdn"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "yunnan",
+      "name": "云南",
+      "aliases": [
+        "yunnan",
+        "yn"
+      ],
+      "isps": {
+        "mobile": [
+          {
+            "name": "云南移动单播",
+            "file": "iptv/isp/yunnan-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/yunnan-mobile.m3u",
+            "channelCount": 191,
+            "streamCount": 196,
+            "ipv4Count": 196,
+            "ipv6Count": 0,
+            "sha256": "95068288119270f4c0d63151dad8a2fa0737f59181c806bef80ef9cb659affe2",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-cx"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "xizang",
+      "name": "西藏",
+      "aliases": [
+        "xizang",
+        "tibet",
+        "xz"
+      ],
+      "isps": {
+        "mobile": [
+          {
+            "name": "西藏移动单播",
+            "file": "iptv/isp/xizang-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/xizang-mobile.m3u",
+            "channelCount": 183,
+            "streamCount": 258,
+            "ipv4Count": 258,
+            "ipv6Count": 0,
+            "sha256": "7b21f5ee31a62453494959b720fdf53ea4652deca395af57b2f14e6068af4765",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-ls"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "shaanxi",
+      "name": "陕西",
+      "aliases": [
+        "shaanxi",
+        "sn"
+      ],
+      "isps": {
+        "mobile": [
+          {
+            "name": "陕西移动单播",
+            "file": "iptv/isp/shaanxi-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/shaanxi-mobile.m3u",
+            "channelCount": 177,
+            "streamCount": 333,
+            "ipv4Count": 333,
+            "ipv6Count": 0,
+            "sha256": "5c881e105dc125bd09f8df46764e5928cfa4a0d1f9e3074505f98164bc39803b",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "sumingyd",
+              "myiptv-cdn"
+            ]
+          }
+        ],
+        "broadcast": [
+          {
+            "name": "陕西广电单播",
+            "file": "iptv/isp/shaanxi-broadcast.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/shaanxi-broadcast.m3u",
+            "channelCount": 312,
+            "streamCount": 385,
+            "ipv4Count": 385,
+            "ipv6Count": 0,
+            "sha256": "b7a19cc8a53dd3bfc358b386be61bce31d4e8f4b869f7eea16036787b39fdb61",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-qly"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "gansu",
+      "name": "甘肃",
+      "aliases": [
+        "gansu",
+        "gs"
+      ],
+      "isps": {
+        "mobile": [
+          {
+            "name": "甘肃移动单播",
+            "file": "iptv/isp/gansu-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/gansu-mobile.m3u",
+            "channelCount": 212,
+            "streamCount": 308,
+            "ipv4Count": 299,
+            "ipv6Count": 9,
+            "sha256": "95019de78f1c22d7b2c938377601a706348b01745b9f3425b38dfb788d593a34",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "sumingyd",
+              "myiptv-lz"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "qinghai",
+      "name": "青海",
+      "aliases": [
+        "qinghai",
+        "qh"
+      ],
+      "isps": {
+        "mobile": [
+          {
+            "name": "青海移动单播",
+            "file": "iptv/isp/qinghai-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/qinghai-mobile.m3u",
+            "channelCount": 127,
+            "streamCount": 161,
+            "ipv4Count": 161,
+            "ipv6Count": 0,
+            "sha256": "850cc17eb0e847f760144d4e6ac33367a9f0e43ba7bbad1d9af70845f30c449b",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-xn"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "ningxia",
+      "name": "宁夏",
+      "aliases": [
+        "ningxia",
+        "nx"
+      ],
+      "isps": {
+        "broadcast": [
+          {
+            "name": "宁夏广电单播",
+            "file": "iptv/isp/ningxia-broadcast.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/ningxia-broadcast.m3u",
+            "channelCount": 127,
+            "streamCount": 136,
+            "ipv4Count": 136,
+            "ipv6Count": 0,
+            "sha256": "8f91d533e0fb289088ee36c09d6fe1368fbe0f82be95d262a7f3bb7667ea4ada",
+            "updatedAt": "2026-12-09T04:34:13.256Z",
+            "upstreams": [
+              "myiptv-gd"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "xinjiang",
+      "name": "新疆",
+      "aliases": [
+        "xinjiang",
+        "xj"
+      ],
+      "isps": {
+        "telecom": [
+          {
+            "name": "新疆电信单播",
+            "file": "iptv/isp/xinjiang-telecom.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/xinjiang-telecom.m3u",
+            "channelCount": 30,
+            "streamCount": 30,
+            "ipv4Count": 30,
+            "ipv6Count": 0,
+            "sha256": "7f1a7c74596184e38ecee9362ebf4baa995919acd54a8ba5e170d610d8423248",
+            "updatedAt": "2026-12-01T12:21:56.960Z",
+            "upstreams": [
+              "laobaitv"
+            ]
+          }
+        ],
+        "mobile": [
+          {
+            "name": "新疆移动单播",
+            "file": "iptv/isp/xinjiang-mobile.m3u",
+            "url": "https://raw.githubusercontent.com/jioycc-ctrl/iptv/main/iptv/isp/xinjiang-mobile.m3u",
+            "channelCount": 30,
+            "streamCount": 30,
+            "ipv4Count": 30,
+            "ipv6Count": 0,
+            "sha256": "7f1a7c74596184e38ecee9362ebf4baa995919acd54a8ba5e170d610d8423248",
+            "updatedAt": "2026-12-01T12:21:56.960Z",
+            "upstreams": [
+              "laobaitv"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
